@@ -2,7 +2,7 @@
  (a) bridge_WM (W<->M, 165 signs), (b) M4b merges (Mahadevan v2), (c) M5c merges (Wells v2).
 Report clusters, conflicts (merges supported on one corpus only or contradicted), and validate implied cross-corpus merges by perplexity."""
 import json, csv, collections, math, random, statistics as st
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 bridge={int(k):v['M'] for k,v in json.load(open(f'{B}/data/bridge_WM.json')).items() if v['M']}
 Mm={int(k):v for k,v in json.load(open(f'{B}/data/model4_merges_v2.json')).items()}
 Wm={int(k):v for k,v in json.load(open(f'{B}/data/model5_merges_wells_v2.json')).items()}

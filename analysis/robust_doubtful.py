@@ -5,7 +5,7 @@ Recompute three Mahadevan headline numbers with ALL lines vs lines with NO doubt
 (c) short-stroke value distribution (F1): counts of values 1,3,7,12.
 Sign list Mahadevan v3; dedupe on final token tuples."""
 import csv, json, collections, random, statistics as st
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 MERGE={int(k):v for k,v in json.load(open(f'{B}/data/model4_merges_v3.json')).items()}
 rows=list(csv.DictReader(open(f'{B}/data/raw/paragorth/data/im77/im77_corpus_lines.csv',encoding='utf-8')))
 SHORT={int(k):v for k,v in json.load(open(f'{B}/data/stroke_signs.json'))['short'].items()}

@@ -4,7 +4,7 @@ core = text with leading opener-class signs and trailing closer-class signs stri
 A title block = the last 3 signs of a core shared by >= 3 unique texts. For each block: count, closers that follow it,
 sites, and the individual parts (the core before the block). Writes data/title_blocks_v1.json."""
 import json, collections
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 Wm={int(k):v for k,v in json.load(open(f'{B}/data/model5_merges_wells_v3.json')).items()}
 bridge={int(k):v['M'][0] for k,v in json.load(open(f'{B}/data/bridge_WM.json')).items() if v['M']}
 cl=json.load(open(f'{B}/data/model1b_consensus_classes.json'))['classes']

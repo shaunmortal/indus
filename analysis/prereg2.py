@@ -1,6 +1,6 @@
 """Prediction registry v2: adds predictions from F26/F27/F19/F23 computed on the WORK set (hold-out untouched). Frozen with SHA-256."""
 import json, collections, hashlib, datetime, random, statistics as st
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 Wm={int(k):v for k,v in json.load(open(f'{B}/data/model5_merges_wells_v3.json')).items()}
 cls=json.load(open(f'{B}/data/model1b_consensus_classes.json'))['classes']; OPEN=set(cls['1']); CLOSE=set(cls['0'])
 work=json.load(open(f'{B}/data/holdout/work.json'))

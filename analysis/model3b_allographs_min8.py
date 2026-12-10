@@ -8,7 +8,7 @@ import csv, json, collections, math, itertools, random
 import numpy as np
 from PIL import Image
 random.seed(3)
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 rows=list(csv.DictReader(open(f'{B}/data/raw/paragorth/data/im77/im77_corpus_lines.csv',encoding='utf-8')))
 seen=set(); seqs=[]
 for r in rows:

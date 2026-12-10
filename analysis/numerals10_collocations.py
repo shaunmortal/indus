@@ -3,7 +3,7 @@ the two readings can be compared sign by sign once the book is in hand. 'Right-a
 Classes: short linear (one tier), short stacked (two/three tiers), long/tall. Distinct texts, Wells v3 / Mahadevan v3.
 Writes data/stroke_collocations_v1.json."""
 import json, csv, collections
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 SS=json.load(open(f'{B}/data/stroke_signs.json'))
 SHORT={int(k):v for k,v in SS['short'].items()}; TIER={int(k):v for k,v in SS['short_tiers'].items()}; TALL={int(k):v for k,v in SS['tall'].items()}
 Mm={int(k):v for k,v in json.load(open(f'{B}/data/model4_merges_v3.json')).items()}

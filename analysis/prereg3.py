@@ -1,6 +1,6 @@
 """Prediction registry 3 (F33): computed on the WORK set only (data/holdout/work.json); hold-out untouched."""
 import json, collections, hashlib
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 work=json.load(open(f'{B}/data/holdout/work.json'))
 TALL={31:1,32:2,33:3,34:4,35:5}; CUP=700
 SS=json.load(open(f'{B}/data/stroke_signs.json')); br=json.load(open(f'{B}/data/bridge_WM.json'))

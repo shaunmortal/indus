@@ -4,7 +4,7 @@ Build a substitution graph among finals (edge weight = number of shared prefixes
 shuffled across texts of equal length (keeps prefixes and final-sign frequencies). Same for initial signs with shared suffixes.
 Sign list: Mahadevan v3. Distinct texts, length >= 3."""
 import csv, json, collections, random, itertools, statistics as st
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 MERGE={int(k):v for k,v in json.load(open(f'{B}/data/model4_merges_v3.json')).items()}
 rows=list(csv.DictReader(open(f'{B}/data/raw/paragorth/data/im77/im77_corpus_lines.csv',encoding='utf-8')))
 seen=set(); T=[]

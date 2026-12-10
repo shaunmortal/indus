@@ -5,7 +5,7 @@ LOT.json = list of objects: {"id": str, "seq": [Wells codes in READING order], "
 Transcribe the lot into Wells v3 codes WITHOUT re-reading the registry numbers; then run this once. Output is written whatever it says.
 --smoke draws a pseudo-lot from the work set (NOT new data; only checks that the code runs and the stats are computed as registered)."""
 import json, sys, math, collections, random
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 Wm={int(k):v for k,v in json.load(open(f'{B}/data/model5_merges_wells_v3.json')).items()}
 bridge={int(k):v['M'][0] for k,v in json.load(open(f'{B}/data/bridge_WM.json')).items() if v['M']}
 cl=json.load(open(f'{B}/data/model1b_consensus_classes.json'))['classes']; CLOSER=set(cl['0']); OPENER=set(cl['1'])

@@ -2,7 +2,7 @@
 import json, csv, collections, glob, os
 import numpy as np
 from PIL import Image
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 def feat(path):
     im=Image.open(path).convert('RGBA'); bg=Image.new('RGBA',im.size,'white'); bg.paste(im,mask=im)
     g=np.array(bg.convert('L'),dtype=float); ink=g<128; ys,xs=np.where(ink)

@@ -1,6 +1,6 @@
 """Validate M5 (Wells) merges by held-out bigram perplexity on ICIT distinct texts, vs look-alike-distinct merges and random merges (M4 protocol)."""
 import csv, json, collections, math, random, statistics as st
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 corp=list(csv.DictReader(open(f'{B}/data/raw/joyboseroy_csv/indus_website_real_corpus.csv')))
 seen=set(); base=[]
 for r in corp:

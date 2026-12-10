@@ -2,7 +2,7 @@
 computed from the WORK set only (hold-out untouched). Each prediction states the statistic, the predicted value, and the falsifier.
 Output: prereg/predictions-1.json + SHA-256, committed to the public repo before any new text is seen."""
 import json, collections, hashlib, datetime
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 Wm={int(k):v for k,v in json.load(open(f'{B}/data/model5_merges_wells_v3.json')).items()}
 cls=json.load(open(f'{B}/data/model1b_consensus_classes.json'))['classes']
 OPEN=set(cls['1']); CLOSE=set(cls['0'])

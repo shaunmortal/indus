@@ -3,7 +3,7 @@ work set (Wells v3 list) and seeds; stability = mean pairwise Adjusted Rand Inde
 Then report the classes at the most stable K, from a consensus (co-association) clustering."""
 import json, random, collections, itertools
 import numpy as np
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 Wm={int(k):v for k,v in json.load(open(f'{B}/data/model5_merges_wells_v3.json')).items()}
 work=json.load(open(f'{B}/data/holdout/work.json'))
 texts=[tuple(Wm.get(w,w) for w in r['seq']) for r in work if r['seq']]

@@ -1,7 +1,7 @@
 """F38: which tall values the cup formula (cup W700/M328 adjacent to a tall stroke) takes on tablets, against the
 value-independent expectation from all tall tokens on tablets. Binomial lower tail. Merged corpus, Wells codes."""
 import json,collections,math
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 objs=json.load(open(f'{B}/data/raw/paragorth/data/derived/merged-corpus-reading-order.json'))
 TALL={31:1,32:2,33:3,34:4,35:5,36:6,37:7}; CUP=700
 byobj=collections.Counter(); bydist=collections.Counter(); tallT=collections.Counter(); seen=set()

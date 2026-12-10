@@ -1,7 +1,7 @@
 """Block inventory and coverage. A block = a contiguous 2-4 sign string occurring as a unit in >=5 distinct seal texts.
 Greedy longest-match tiling of each text with blocks; measure token coverage and the number of blocks needed, vs a bigram-sampled null corpus."""
 import json, collections, random
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 Wm={int(k):v for k,v in json.load(open(f'{B}/data/model5_merges_wells_v3.json')).items()}
 bridge={int(k):v['M'][0] for k,v in json.load(open(f'{B}/data/bridge_WM.json')).items() if v['M']}
 mc=json.load(open(f'{B}/data/raw/paragorth/data/derived/merged-corpus-reading-order.json'))

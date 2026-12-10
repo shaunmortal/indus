@@ -3,7 +3,7 @@ Test on the merged corpus (5,369 objects, Wells codes, CISI object classes): if 
 should differ across object classes (pots of many sizes vs mass-produced tablets); if it is a formula, one favoured value
 recurs everywhere. Also: texts shared verbatim between pots and tablets (Wells fig. 5.4)."""
 import json, collections
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 objs=json.load(open(f'{B}/data/raw/paragorth/data/derived/merged-corpus-reading-order.json'))
 TALL={31:1,32:2,33:3,34:4,35:5}; CUP=700
 def cls(t):

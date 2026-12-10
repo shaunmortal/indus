@@ -5,7 +5,7 @@ only if it is the top image match, its scores sit inside the known-pair range (>
 runner-up image score is clearly lower. Writes data/bridge_new_candidates_v2.json (for Ayush/Claude to eyeball)."""
 import json, csv, collections, numpy as np
 from PIL import Image
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 Wm={int(k):v for k,v in json.load(open(f'{B}/data/model5_merges_wells_v3.json')).items()}
 bridge={int(k):v['M'][0] for k,v in json.load(open(f'{B}/data/bridge_WM.json')).items() if v['M']}
 def featM(m):

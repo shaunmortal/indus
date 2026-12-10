@@ -1,7 +1,7 @@
 """Anchor-readiness drill: if ONE element (title block, closer, opener formula, single sign) were read from an anchor,
 how many distinct seal texts and tokens would it touch? Ranks what is worth hunting in bilingual/anchor material. (F35)"""
 import json,collections
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 Wm={int(k):v for k,v in json.load(open(f'{B}/data/model5_merges_wells_v3.json')).items()}
 bridge={int(k):v['M'][0] for k,v in json.load(open(f'{B}/data/bridge_WM.json')).items() if v['M']}
 mc=json.load(open(f'{B}/data/raw/paragorth/data/derived/merged-corpus-reading-order.json'))

@@ -2,7 +2,7 @@
 (1) share of ICIT widths that are exact multiples of 0.05 inch; (2) direct join of ICIT seals to Marshall/Mackay seals
 through IM77 (same site, identical sign sequence, unique on both sides) and |ICIT width - catalogue width x 25.4|."""
 import json,csv,statistics as st
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 seals=list(csv.DictReader(open(f'{B}/data/icit_seal.csv'))); sites={r['SITEID']:r for r in csv.DictReader(open(f'{B}/data/icit_site.csv'))}
 sitename={k:(v.get('NAME') or v.get('SITE') or list(v.values())[1]) for k,v in sites.items()}
 W=[(r['SEALID'],sitename.get(r['SITEID'],'?'),float(r['WIDTH'])) for r in seals if float(r['WIDTH'] or 0)>0 and float(r['WIDTH'])<200]

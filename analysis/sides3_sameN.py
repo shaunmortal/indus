@@ -1,7 +1,7 @@
 """F39: on two-sided tablets/sealings (IM77, side field), does the same side-1 text always carry the same side-2 tall value?
 Receipt model: N varies freely per object. Fixed-issue model: N constant per side-1 text. Null: N shuffled within object type."""
 import csv,json,collections,random
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 TALL={int(k):v for k,v in json.load(open(f'{B}/data/stroke_signs.json'))['tall'].items()}
 rows=list(csv.DictReader(open(f'{B}/data/raw/paragorth/data/im77/im77_corpus_lines.csv',encoding='utf-8')))
 obj=collections.defaultdict(dict)

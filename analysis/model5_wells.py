@@ -4,7 +4,7 @@ import csv, json, collections, math, itertools, random
 import numpy as np
 from PIL import Image
 random.seed(3); np.random.seed(3)
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 valid={int(r['GLYPHID']) for r in csv.DictReader(open(f'{B}/data/icit_glyph.csv')) if r['CODEPOINT_HEX']!='2047'}
 corp=list(csv.DictReader(open(f'{B}/data/raw/joyboseroy_csv/indus_website_real_corpus.csv')))
 seen=set(); seqs=[]

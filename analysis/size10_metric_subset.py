@@ -2,7 +2,7 @@
 seals from sites measured metrically in post-1950 reports (Lothal, Kalibangan, Nausharo, Allahdino, Banawali, Dholavira...).
 Mohenjo-daro, Harappa and Chanhu-daro (Marshall/Mackay/Vats, inches) excluded. Site x length strata, residual area, permutation."""
 import csv,json,collections,random,statistics as st
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 seals={r['SEALID']:r for r in csv.DictReader(open(f'{B}/data/icit_seal.csv'))}; sites={r['SITEID']:r for r in csv.DictReader(open(f'{B}/data/icit_site.csv'))}
 sitename={k:(v.get('NAME') or v.get('SITE') or list(v.values())[1]) for k,v in sites.items()}
 Wm={int(k):v for k,v in json.load(open(f'{B}/data/model5_merges_wells_v3.json')).items()}

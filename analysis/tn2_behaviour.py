@@ -3,7 +3,7 @@ and ask how often LA(a) and LA(b) are ADJACENT in Indus texts (symmetric adjacen
 Statistic: weighted mean of Indus adjacency PMI over TN pair occurrences (pairs whose both members have a look-alike >=0.60).
 Null: 2000 random re-assignments of look-alikes drawn from Indus signs with matched token frequency (same frequency decile)."""
 import json, csv, collections, random, math, statistics as st
-B='/Users/Happy/Desktop/plugins/indus'
+B=str(__import__('pathlib').Path(__file__).resolve().parent.parent)  # repo root, any clone
 MERGE={int(k):v for k,v in json.load(open(f'{B}/data/model4_merges_v3.json')).items()}
 rows=list(csv.DictReader(open(f'{B}/data/raw/paragorth/data/im77/im77_corpus_lines.csv',encoding='utf-8')))
 seen=set(); T=[]
