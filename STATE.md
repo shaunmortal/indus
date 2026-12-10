@@ -481,3 +481,12 @@ Method note: the first run used an over-representation statistic (in-set count >
 6. Code + data fully open and reproducible.
 7. Written predictions for unexcavated / unseen inscriptions before seeing them (Ventris tripod test).
 8. Final bar: peer-reviewed publication that survives scholarly attack. Prize requires archaeologist acceptance.
+
+### F42 (2026-12-10) F12 survives a FRESH measurement: seal faces measured on the CISI photographs — analysis/cisi_sizes.py
+Answer to F36 ('all size results rest on one measurement set'). macOS Vision OCR (analysis/ocr_vision.swift, no install) reads every 'X-123 A' caption on every SEALS plate of CISI vols 1-2; the photo directly above is measured in pixels (output data/cisi_photo_sizes_v1.json, 1,572 faces, 968 near-square). Scale check against ICIT: median 7.96 px/mm, 90% of seals within 7.6-8.4, photo area vs ICIT area r = 0.916 (photos are printed at one scale; 9 plate pages are off-scale and do not change the result).
+Same test as F12 (steatite square seals, site x length strata >= 5, 10,000 stratified permutations, one-sided, seed 20261210), 430 seals with text + photo + ICIT size:
+- Handled jar W741 = M343 (47 seals): ICIT areas -32%, p = 0.0001; PHOTO areas -28%, p = 0.0001. Complete seals only, off-scale pages dropped: -30%, p = 0.0004.
+- Repeated text (F27, 38 seals here): ICIT -13% p = 0.087; PHOTO -16% p = 0.034.
+- New sample (seals with NO ICIT size, n = 114, 9 with W741): -22%, p = 0.077. But 94 of the 145 are broken seals (corpus 'complete' = N), so the photo measures a fragment; not a usable replication.
+=> F12 is NOT an artefact of the 1930s inch catalogues or of their transcription into ICIT: a second, independent measurement of the same seals gives the same effect at the same strength. What is still missing is a new SAMPLE of whole seals (P12 on CISI vol. 3.1 / Rakhigarhi / HARP). Status of F12: 'suggestive' -> 'robust to measurement; awaiting an independent sample'.
+
