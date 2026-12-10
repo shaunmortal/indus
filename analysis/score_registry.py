@@ -1,4 +1,4 @@
-"""Score a NEW lot of inscriptions against the frozen registries (prereg/predictions-1..4). Usage:
+"""Score a NEW lot of inscriptions against the frozen registries (prereg/predictions-1..6). Usage:
   python analysis/score_registry.py LOT.json [--out prereg/results-<name>.md]
 LOT.json = list of objects: {"id": str, "seq": [Wells codes in READING order], "type": "SEAL:S"|"SEAL:R" (= RECTANGULAR text-only bar seal; the registry's "round" means this, F44; circular seals are "SEAL:C")|"TAB:B"|"TAB:I"|"TAB:C"|"POT"|"TAG"|..., "site": str,
   optional "side": 1|2 with "object": str for two-sided objects, optional "animal": str, optional "area_mm2": float}
@@ -81,6 +81,11 @@ def score(lot):
     if pairs: add('P16',sum(pairs.values()),max(pairs,key=pairs.get),None,'pred modal 3; falsified modal 1 or >=4 on >=15 pairs')
     if pairs:
         t=sum(pairs.values()); add('P17',t,{'value5':round(pairs[5]/t,3),'value1':round(pairs[1]/t,3),'values_2_3_4':round((pairs[2]+pairs[3]+pairs[4])/t,3)},None,'pred value5 0.0, value1 0.115, values 2-4 0.846; falsified on >=20 pairs if value5 >= 0.10 or values 2-4 < 0.60')
+    # P20 (prereg/predictions-6.json): person sign W90/W91 next to a numeral, texts from outside the Indus region; raw Wells codes
+    WEST={'Dilmun','Failaka','Girsu','Hajar','Janabiyah','Kalba','Karzakan','Kish','Luristan','Nippur',"Qala'at al-Bahrain","Ra's al-Junayz",'Saar','Salut','Susa','Tell Umma','Tello','Tepe Yahya','Ur','Altyn Depe','Gonur Depe','Bahrain','Saudi Arabia','Oman','UAE','Iran','Iraq','Kuwait'}
+    NUM20={1,3,4,5,13,16,17,18,31,32,33,34,35,55}
+    pw=[o['seq'] for o in lot if o.get('site') in WEST and any(g in (90,91) for g in o['seq'])]
+    if pw: add('P20',len(pw),round(sum(any(q[i] in (90,91) and ((i>0 and q[i-1] in NUM20) or (i+1<len(q) and q[i+1] in NUM20)) for i in range(len(q))) for q in pw)/len(pw),3),None,'pred 0.64; falsified <= 0.20 on >=5 texts with W90/W91')
     # P6, P8, P12 need side/animal/area fields
     for pid,field in (('P6','side'),('P8','animal'),('P12','area_mm2')):
         if not any(field in o for o in lot): add(pid,0,None,'not scorable','lot lacks field '+field)
@@ -100,6 +105,7 @@ def verdicts(R):
         if pid=='P7' and n>=30: f='FALSIFIED' if (v<20 or v>60) else 'passed'
         if pid=='P15' and n>=40: f='FALSIFIED' if v>=0.12 else 'passed'
         if pid=='P16' and n>=15: f='FALSIFIED' if (v==1 or v>=4) else 'passed'
+        if pid=='P20' and n>=5: f='FALSIFIED' if v<=0.20 else 'passed'
         if pid=='P17' and n>=20: f='FALSIFIED' if (v['value5']>=0.10 or v['values_2_3_4']<0.60) else 'passed'
         if pid=='P14' and n>=25:
             sealv=next((x[2] for x in R if x[0]=='P15'),None); f='FALSIFIED' if (v<0.06 or (sealv is not None and v<=sealv)) else 'passed'
