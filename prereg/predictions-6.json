@@ -1,0 +1,21 @@
+{
+ "author": "Ayush Kumar (India), with Claude",
+ "basis": "full published merged corpus (all texts, incl. those in the hold-out; this concerns sign adjacency on finds from outside the Indus region, which the hold-out was not built for). Targets are NEW, unpublished inscriptions only.",
+ "frozen": "2026-12-10",
+ "note": "From F48: in the 30 West Asian / Gulf / Central Asian texts, the person sign W90 (M1) or W91 stands directly next to a numeral sign in 7 of 11 texts that carry it; at Indus sites 9 of 141 (one-sided Fisher p = 9e-6). Adjacency does not depend on reading direction (several Gulf texts have unknown direction). Numerals = Wells 1, 3, 4, 5, 13, 16, 17, 18, 31-35, 55 (W2 excluded).",
+ "predictions": [
+  {
+   "falsifier": "observed share <= 0.20 on >= 5 new texts carrying W90/W91 (would be home-like)",
+   "home_baseline": 0.064,
+   "id": "P20",
+   "n_work": {
+    "home_texts_with_person_sign": 141,
+    "west_texts_with_person_sign": 11
+   },
+   "predicted": 0.64,
+   "scope": "new Indus-script inscriptions found OUTSIDE the Indus region (Gulf, Iran, Mesopotamia, Central Asia), e.g. Failaka 2025 seals",
+   "stat": "share of texts carrying W90 or W91 in which that sign stands directly next to a numeral sign"
+  }
+ ],
+ "supersedes": null
+}
