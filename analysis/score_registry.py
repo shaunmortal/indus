@@ -1,6 +1,6 @@
 """Score a NEW lot of inscriptions against the frozen registries (prereg/predictions-1..4). Usage:
   python analysis/score_registry.py LOT.json [--out prereg/results-<name>.md]
-LOT.json = list of objects: {"id": str, "seq": [Wells codes in READING order], "type": "SEAL:S"|"SEAL:R"|"TAB:B"|"TAB:I"|"TAB:C"|"POT"|"TAG"|..., "site": str,
+LOT.json = list of objects: {"id": str, "seq": [Wells codes in READING order], "type": "SEAL:S"|"SEAL:R" (= RECTANGULAR text-only bar seal; the registry's "round" means this, F44; circular seals are "SEAL:C")|"TAB:B"|"TAB:I"|"TAB:C"|"POT"|"TAG"|..., "site": str,
   optional "side": 1|2 with "object": str for two-sided objects, optional "animal": str, optional "area_mm2": float}
 Transcribe the lot into Wells v3 codes WITHOUT re-reading the registry numbers; then run this once. Output is written whatever it says.
 --smoke draws a pseudo-lot from the work set (NOT new data; only checks that the code runs and the stats are computed as registered)."""

@@ -185,3 +185,6 @@ What remains is smaller: on every Harappa tablet with a row of dots-in-circle th
 With apologies for the error, and with respect,
 Ayush Kumar
 Bhopal, India
+
+
+NOTE 2026-12-10 (before sending any follow-up): the October emails and paper v0.4 say 'round seals'; these are rectangular text-only BAR seals (type code SEAL:R misread; STATE F44). Add one correction line. Also Draft 7's circles sentence is outdated (now 4 of 7 distinct issues, p = 0.12).
