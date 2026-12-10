@@ -447,12 +447,30 @@ Per counted sign (the sign after the numeral, Mukhopadhyay's order), the signatu
 Method note: the first run used an over-representation statistic (in-set count >= observed); it flagged W390 and W220, whose values include 3, 5, 6, 7. That answers a different question; exclusivity is what the hypothesis predicts, so the signature test replaced it in the same session. Both outputs were seen before this entry was written.
 => A stroke value is not the name of a weight denomination: the commonest non-trivial stroke value (3) is a multiple the weight system does not make. Limit: a quantity of 3u can be weighed as 2u + 1u, so this does not exclude 'strokes count goods that were weighed'; volume or count measures cannot be tested (no Indus volume standard dataset). The weights route is closed as an anchor in print: no inscribed Indus weight exists in the largest open dataset.
 
+### F42 (2026-12-10) F12 survives a FRESH measurement: seal faces measured on the CISI photographs — analysis/cisi_sizes.py
+Answer to F36 ('all size results rest on one measurement set'). macOS Vision OCR (analysis/ocr_vision.swift, no install) reads every 'X-123 A' caption on every SEALS plate of CISI vols 1-2; the photo directly above is measured in pixels (output data/cisi_photo_sizes_v1.json, 1,572 faces, 968 near-square). Scale check against ICIT: median 7.96 px/mm, 90% of seals within 7.6-8.4, photo area vs ICIT area r = 0.916 (photos are printed at one scale; 9 plate pages are off-scale and do not change the result).
+Same test as F12 (steatite square seals, site x length strata >= 5, 10,000 stratified permutations, one-sided, seed 20261210), 430 seals with text + photo + ICIT size:
+- Handled jar W741 = M343 (47 seals): ICIT areas -32%, p = 0.0001; PHOTO areas -28%, p = 0.0001. Complete seals only, off-scale pages dropped: -30%, p = 0.0004.
+- Repeated text (F27, 38 seals here): ICIT -13% p = 0.087; PHOTO -16% p = 0.034.
+- New sample (seals with NO ICIT size, n = 114, 9 with W741): -22%, p = 0.077. But 94 of the 145 are broken seals (corpus 'complete' = N), so the photo measures a fragment; not a usable replication.
+=> F12 is NOT an artefact of the 1930s inch catalogues or of their transcription into ICIT: a second, independent measurement of the same seals gives the same effect at the same strength. What is still missing is a new SAMPLE of whole seals (P12 on CISI vol. 3.1 / Rakhigarhi / HARP). Status of F12: 'suggestive' -> 'robust to measurement; awaiting an independent sample'.
+
+### F43 (2026-12-10) The Mohenjo-daro COPPER TABLETS write in the ROUND-seal lexicon — analysis/copper_round.py
+Lead: the copper-tablet label texts (one text per icon, Parpola's observation, reproduced: hare 12/12 one text, elephant 11/11, rhino 2/2, 'Anth' 10/11) end in W407 = M169 and open with W806 = M387, the two signs F19 found ROUND-seal-favoured on seals alone. Tested on all distinct texts (mould rule), per site and object class:
+- Share of texts with a round-favoured sign (W407/W806/W154, fixed in F19 before copper was looked at): copper 22.9% (96 distinct texts) vs round seals 25.0% vs square seals 2.0% at Mohenjo-daro; length-stratified permutation copper vs square: 22 vs 3.4 expected, p = 0.00005. Ending in W407: 12 vs 1.2, p = 0.00005.
+- WHOLE LEXICON (97 signs >= 10 occurrences; round-favour and copper-favour measured against two disjoint halves of the square seals, so no shared-denominator artefact; null = square texts posing as copper): Spearman rho +0.47 vs null 99th pct +0.28, max +0.35 (200 splits). No other class comes near: Mohenjo-daro moulded tablets +0.14, pottery +0.22; Harappa moulded +0.04, incised -0.09, pottery +0.20 (all inside their nulls).
+- Robust: copper label families collapsed (96 -> 42) rho +0.47; the 5 most shared signs dropped +0.39 (null max +0.30); both +0.41 (max +0.30).
+- Sequences, not just signs: copper and round seals share 40 non-jar bigrams vs 20.6 +- 2.8 for equal samples of square seals (p = 0.0002); the shared pairs include pieces of the icon labels (elephant 706-33 / 33-923, hare 705-33, rhino 235-233, loop 415-220 / 220-845, tiger 798-240).
+- Not a period effect: round-favour vs Late-vs-Intermediate square seals rho +0.09; round-sign share 1.8% in both periods.
+- The label pieces also occur on square seals (706-33, 705-33 are parts of the common title blocks, F28), and there they sit on unicorn seals: the icon tie of the copper labels does not carry over to seal animals (consistent with F14).
+=> Two object classes that look unrelated (Mohenjo-daro copper tablets: one text per icon, amulet- or token-like; round seals: the Gulf-type tradition, F19) draw on ONE vocabulary that square seals, moulded and incised tablets and pottery do not use. Reading (not claim): a shared register, e.g. a cult or institution whose label texts (tied 1:1 to icons on copper) also form the names or titles on round seals. Literature check open: a quick web search found no published statement of this link; Parpola 1994 (copper-tablet chapter) still to be read for it. Next tests: (1) do Gulf-found round seals (Failaka, Bahrain) share the copper bigrams too; (2) does the copper icon predict anything on the round seals that carry the same label pieces.
+
 ## Phase 3 candidates (pick at next session)
 - Independent size replication: Mackay 1938 FEM (asi.nic.in/asi_books/9954.pdf) and Marshall 1931 vol. II seal catalogues list dimensions per seal; OCR + join by CISI/field number. Needed before note 2 circulates.
-- Mound F / M176 confound: split Harappa objects by excavator (Vats 1920s-30s vs HARP 1986+) using CISI number ranges.
+- (done in F18) Mound F / M176 confound: not an excavator artefact.
 - Susa text O shape test (low prior).
 - PNAS weights xlsx via Chrome (JS interstitial), then stroke-set vs denomination-set per unit sign.
-- Round-seal lexicon: what co-occurs with M169/M387 on round seals; are round-seal texts shorter/longer; do they lack the jar closer (paragorth says home frame 13%).
+- Round-seal lexicon (F43: shared with the Mohenjo-daro copper tablets; open: Gulf-found round seals): what co-occurs with M169/M387 on round seals; are round-seal texts shorter/longer; do they lack the jar closer (paragorth says home frame 13%).
 
 ## Next (in order)
 0. (done 2026-10-15 late) data/title_blocks_v1.json: the title-block inventory promised in paper section 6 (18 blocks, 85 unique names; top: W220-705-33 / M59-336-89 + W520 on 22 names, 22 distinct individual parts; W255-435-690 / M51-130-149 + jar on 10). analysis/title_blocks.py. REPLICATED on Mahadevan 1977 (independent transcription; data/title_blocks_v1_mahadevan.json): 776 unique seal texts, 38 blocks, 169 names; top blocks identical: M59-336-89 + M211 (19 names, 19 distinct individuals; ICIT 22), M59-249-162 + jar (14), M51-130-149 + jar (12; ICIT 10), M343-249-162 + jar (7); 9 blocks shared between the two inventories.
@@ -481,12 +499,3 @@ Method note: the first run used an over-representation statistic (in-set count >
 6. Code + data fully open and reproducible.
 7. Written predictions for unexcavated / unseen inscriptions before seeing them (Ventris tripod test).
 8. Final bar: peer-reviewed publication that survives scholarly attack. Prize requires archaeologist acceptance.
-
-### F42 (2026-12-10) F12 survives a FRESH measurement: seal faces measured on the CISI photographs — analysis/cisi_sizes.py
-Answer to F36 ('all size results rest on one measurement set'). macOS Vision OCR (analysis/ocr_vision.swift, no install) reads every 'X-123 A' caption on every SEALS plate of CISI vols 1-2; the photo directly above is measured in pixels (output data/cisi_photo_sizes_v1.json, 1,572 faces, 968 near-square). Scale check against ICIT: median 7.96 px/mm, 90% of seals within 7.6-8.4, photo area vs ICIT area r = 0.916 (photos are printed at one scale; 9 plate pages are off-scale and do not change the result).
-Same test as F12 (steatite square seals, site x length strata >= 5, 10,000 stratified permutations, one-sided, seed 20261210), 430 seals with text + photo + ICIT size:
-- Handled jar W741 = M343 (47 seals): ICIT areas -32%, p = 0.0001; PHOTO areas -28%, p = 0.0001. Complete seals only, off-scale pages dropped: -30%, p = 0.0004.
-- Repeated text (F27, 38 seals here): ICIT -13% p = 0.087; PHOTO -16% p = 0.034.
-- New sample (seals with NO ICIT size, n = 114, 9 with W741): -22%, p = 0.077. But 94 of the 145 are broken seals (corpus 'complete' = N), so the photo measures a fragment; not a usable replication.
-=> F12 is NOT an artefact of the 1930s inch catalogues or of their transcription into ICIT: a second, independent measurement of the same seals gives the same effect at the same strength. What is still missing is a new SAMPLE of whole seals (P12 on CISI vol. 3.1 / Rakhigarhi / HARP). Status of F12: 'suggestive' -> 'robust to measurement; awaiting an independent sample'.
-
