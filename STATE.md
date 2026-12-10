@@ -512,8 +512,8 @@ Inventory (same day): data/numeral_words_v1.json = 20 seal contexts with a fixed
 
 ### F51 (2026-12-11) Parpola's 'seven + fish' (elu-min, Ursa Major) rests on ONE seal; 'six + fish' is a real fixed compound — analysis/astral_pairs.py
 Two independent transcriptions, distinct texts:
-- SIX + fish: IM77 (M108/M109) 13 of 33 sixes are followed by a fish sign (39%; M109 alone 13 of 30); Wells (W16) 10 of 27 (37%; seals, binomial p = 0.0009 against the 12% base rate, F50). A fixed compound in both corpora, as Parpola's aru-min (Pleiades) needs.
-- SEVEN + fish: IM77 (M110/M111/M112) 1 of 67; Wells (W17) 1 of 69. The single text is the same object in both: Harappa seal H-9 = IM77 4009 (unicorn), whose whole text is 'seven + fish' — the seal Parpola cites (harappa.com, 'Pleiades and seven sages'). Seven is otherwise bound to M194 (20) and M197 (14) and the jar (10) (already in F5/F34).
+- SIX + fish (script output; distinct texts over all object types): IM77 (M108/M109) 11 of 29 (38%); Wells (W16) 13 of 38 (34%). On seals alone: IM77 M109 13 of 30, Wells 10 of 27 (binomial p = 0.0009 against the 12% base rate, F50). A fixed compound in both corpora, as Parpola's aru-min (Pleiades) needs.
+- SEVEN + fish: IM77 (M110/M111/M112) 1 of 62; Wells (W17) 1 of 65. The single text is the same object in both: Harappa seal H-9 = IM77 4009 (unicorn), whose whole text is 'seven + fish' — the seal Parpola cites (harappa.com, 'Pleiades and seven sages'). Seven is otherwise followed by M194 (IM77 19; Wells W585 19), M197 (14; W575 14) and the jar (13; 7) (already in F5/F34).
 => Of Parpola's two astral compounds, one (six + fish) is a frequent fixed unit; the other (seven + fish) is a hapax. A reading system in which 'seven + fish' names a constellation has to explain why the commonest 'seven' compounds are seven + M194 / M197, never fish. This does not refute the Dravidian hypothesis; it weakens the evidential weight of the elu-min reading to a single seal. Sources: harappa.com/content/pleiades-and-seven-sages; harappa.com/node/3129 ('The Fish signs').
 
 ## Phase 3 candidates (pick at next session)
