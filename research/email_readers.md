@@ -150,3 +150,38 @@ Could your library provide scans (any resolution at which the photographs are le
 With thanks,
 Ayush Kumar
 Bhopal, India — ayushkumar2.0ds@gmail.com
+
+## DRAFT 6: follow-up to the ASI Central Archaeological Library (2026-12-10; not sent; reply in the thread of Email 5)
+Subject: Re: Request for scans of ~100 plate pages, CISI vol. 3.1 (Memoirs of the ASI 96), for non-commercial research
+
+Dear Librarian,
+
+A gentle follow-up to my request of 17 October for scans of plate pages from CISI vol. 3.1 (Memoirs of the ASI 96, 2010). If scanning is not possible, could you tell me whether the volume can be consulted in the reading room, and on which days and with what identification? I will come in person. If another ASI library (Pune, Kolkata or a Circle library) holds it, a pointer would help equally.
+
+With thanks,
+Ayush Kumar
+Bhopal, India — ayushkumar2.0ds@gmail.com
+
+## DRAFT 7: follow-up to Frenez, updated 2026-12-10 (replaces the 2026-10-29 draft; not sent)
+Subject: Re: A reproducible structural account of the Indus seal texts — request for a critical read
+
+Dear Dr Frenez,
+
+A short follow-up in case my earlier messages were buried. Two results since October may interest you directly. First, using the 408 Indus weights of Ialongo, Hermann & Rahmstorf (2021), the weight system uses 1, 2 and 4 units of 13.6 g, while the commonest non-trivial stroke value on seals and tablets is 3: the stroke numerals are not names of weight denominations. Second, a sweep of every tablet page of CISI vols. 1-2 found a further set of three-sided Harappa tablets (vol. 2 p. 343, H-974-984) whose third side carries a row of circle-dots; on 10 of 12 tablets with a cup + strokes side the circle count equals the stroke count (permutation p = 0.018). Both are in the repository (github.com/shaunmortal/indus, STATE.md F40-F41). If a critical read is not possible, one line pointing me to the right reader would be just as valuable.
+
+With thanks,
+Ayush Kumar
+Bhopal, India
+
+## DRAFT 8: correction to Prof. Parpola (2026-12-10; NOT sent — Ayush: emails later). Reply in the thread of Email 4 (aparpola@gmail.com)
+Subject: Re: The dots-in-circle side of the Harappa prism tablets — a correction
+
+Dear Professor Parpola,
+
+I must correct my message of 17 October. Seven of the tablets I counted (H-352, 353, 354, 356, 357, and H-978, 979 from CISI vol. 2 p. 343, which I have since read) carry one and the same text with the same 3 + cup side and three dots-in-circle; they are one issue, and I counted them as independent. Counted once per distinct text, the dot count equals the stroke count on 4 of 7 issues, which chance does about one time in eight; the 'p about 0.02' I gave you is withdrawn. Two tablets (H-982, H-983) have four strokes beside the cup and three dots. The readings were re-counted blind, face by face, and agree with what I sent.
+
+What remains is smaller: on every Harappa tablet with a row of dots-in-circle that I can read in CISI vols. 1-2, the row has two or three, never more. My two questions stand, in particular whether vol. 3 shows further three-sided tablets with a different text.
+
+With apologies for the error, and with respect,
+Ayush Kumar
+Bhopal, India

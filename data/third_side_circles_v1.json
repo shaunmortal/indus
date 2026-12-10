@@ -219,6 +219,126 @@
    "C": "dots-in-circle, count not given",
    "circles": null,
    "conf": "quadratic prisms; counts unknown"
+  },
+  {
+   "cisi": "H-978",
+   "plate": "CISI2 p.343",
+   "strokes": 3,
+   "circles": 3,
+   "B": "V+3",
+   "C": "3 circle-dots",
+   "conf": "clear",
+   "read_by": "Claude 2026-12-10: multi-agent sweep of all CISI vol. 1-2 tablet/misc pages, then zoom check by Claude; NOT yet checked by Ayush"
+  },
+  {
+   "cisi": "H-979",
+   "plate": "CISI2 p.343",
+   "strokes": 3,
+   "circles": 3,
+   "B": "U/V+3",
+   "C": "3 circle-dots",
+   "conf": "clear (B photographed at an angle)",
+   "read_by": "Claude 2026-12-10: multi-agent sweep of all CISI vol. 1-2 tablet/misc pages, then zoom check by Claude; NOT yet checked by Ayush"
+  },
+  {
+   "cisi": "H-982",
+   "plate": "CISI2 p.343",
+   "strokes": 4,
+   "circles": 3,
+   "B": "V+4",
+   "C": "3 circle-dots (wider gap before the third)",
+   "conf": "clear at 5x zoom: four strokes after the V",
+   "read_by": "Claude 2026-12-10: multi-agent sweep of all CISI vol. 1-2 tablet/misc pages, then zoom check by Claude; NOT yet checked by Ayush"
+  },
+  {
+   "cisi": "H-974",
+   "plate": "CISI2 p.343",
+   "strokes": null,
+   "circles": 3,
+   "B": "worn/broken in five photos, no strokes readable",
+   "C": "3 circle-dots",
+   "conf": "C clear",
+   "read_by": "Claude 2026-12-10: multi-agent sweep of all CISI vol. 1-2 tablet/misc pages, then zoom check by Claude; NOT yet checked by Ayush"
+  },
+  {
+   "cisi": "H-980",
+   "plate": "CISI2 p.343",
+   "strokes": null,
+   "circles": null,
+   "B": "about 3 grooves, broken, no V seen",
+   "C": "2 clear + 1 worn",
+   "conf": "too worn to count",
+   "read_by": "Claude 2026-12-10: multi-agent sweep of all CISI vol. 1-2 tablet/misc pages, then zoom check by Claude; NOT yet checked by Ayush"
+  },
+  {
+   "cisi": "H-981",
+   "plate": "CISI2 p.343",
+   "strokes": null,
+   "circles": null,
+   "B": "V + strokes broken off",
+   "C": "2 circle-dots on a fragment",
+   "conf": "fragment",
+   "read_by": "Claude 2026-12-10: multi-agent sweep of all CISI vol. 1-2 tablet/misc pages, then zoom check by Claude; NOT yet checked by Ayush"
+  },
+  {
+   "cisi": "H-983",
+   "plate": "CISI2 p.343",
+   "strokes": 4,
+   "circles": 3,
+   "B": "4 strokes + cup (ICIT side [34, 700]); on the plate the B photos show about four strokes and a sign at the right, V not clear",
+   "C": "3 circle-dots (C and C bis)",
+   "conf": "medium: stroke count 4 from ICIT + plate; C third circle damaged",
+   "read_by": "Claude 2026-12-10: multi-agent sweep of all CISI vol. 1-2 tablet/misc pages, then zoom check by Claude; NOT yet checked by Ayush"
+  },
+  {
+   "cisi": "H-984",
+   "plate": "CISI2 p.343",
+   "strokes": null,
+   "circles": null,
+   "B": "broken",
+   "C": "2 clear, third broken",
+   "conf": "fragment",
+   "read_by": "Claude 2026-12-10: multi-agent sweep of all CISI vol. 1-2 tablet/misc pages, then zoom check by Claude; NOT yet checked by Ayush"
+  },
+  {
+   "cisi": "H-853",
+   "plate": "CISI2 p.332 (moulded, bas-relief)",
+   "strokes": 3,
+   "circles": null,
+   "B": "3+V (raised)",
+   "C": "circle-dot at each END + worn element between",
+   "conf": "end-pair frame, not a count row",
+   "read_by": "Claude 2026-12-10: multi-agent sweep of all CISI vol. 1-2 tablet/misc pages, then zoom check by Claude; NOT yet checked by Ayush"
+  },
+  {
+   "cisi": "H-854",
+   "plate": "CISI2 p.332 (moulded, bas-relief)",
+   "strokes": null,
+   "circles": null,
+   "B": "strokes+V, unclear",
+   "C": "circle-dot at each END + element between",
+   "conf": "end-pair frame",
+   "read_by": "Claude 2026-12-10: multi-agent sweep of all CISI vol. 1-2 tablet/misc pages, then zoom check by Claude; NOT yet checked by Ayush"
+  },
+  {
+   "cisi": "H-855",
+   "plate": "CISI2 p.332 (moulded, bas-relief)",
+   "strokes": null,
+   "circles": null,
+   "B": "B: end-pair + central dot; A: end-pair + wavy line",
+   "C": "C: ink number + pits",
+   "conf": "no strokes; end-pair frames",
+   "read_by": "Claude 2026-12-10: multi-agent sweep of all CISI vol. 1-2 tablet/misc pages, then zoom check by Claude; NOT yet checked by Ayush"
+  },
+  {
+   "cisi": "H-856",
+   "plate": "CISI2 p.332 (moulded, bas-relief)",
+   "strokes": null,
+   "circles": null,
+   "B": "A, B: end-pair circles",
+   "C": "C: ink number",
+   "conf": "no strokes; end-pair frames",
+   "read_by": "Claude 2026-12-10: multi-agent sweep of all CISI vol. 1-2 tablet/misc pages, then zoom check by Claude; NOT yet checked by Ayush"
   }
  ],
  "summary": {
@@ -230,5 +350,8 @@
   "coin_p_cup": 0.02,
   "readers": "Claude + Ayush (plates) + Parpola 2020 (H-1942)"
  },
- "note_P18": "H-338 (fish-shaped, cluster of 5-6 dots) was seen minutes after P18 was frozen and is logged as the first observation against it; rows on rectangular tablets remain 2-3 (H-295, 352-367, 888-889)."
+ "note_P18": "H-338 (fish-shaped, cluster of 5-6 dots) was seen minutes after P18 was frozen and is logged as the first observation against it; rows on rectangular tablets remain 2-3 (H-295, 352-367, 888-889).",
+ "note_2026-12-10": "Sweep of 187 CISI vol. 1-2 tablet/copper/misc/ivory/bangle plate pages (4 agents, every page logged; known positive pages included blind and all recovered). New row sides: vol. 2 p. 343 (PDF 378) H-974-984 (Vats-era incised, Pakistan collections). Moulded H-849-856 (p. 332) carry END-PAIR circles framing another element, or a herringbone (H-849, H-850): a frame motif, kept out of the count tests. Elsewhere only single or decorative ring-dots (H-342 B, H-349 B rosette, H-972 B cluster of 3 on a heart-shaped tablet, ivory rod ends M-1651, H-1017, ivory cube M-1654).",
+ "summary_superseded_note": "coin_p values assume a 50/50 match chance; both marginals are dominated by 3, so use the exact permutation p from analysis/circles_pairs.py instead",
+ "blind_check_2026-12-10": "Faces of 12 pair tablets cut out, renamed at random and shuffled; read by two fresh agents with no tablet numbers and no hypothesis. Reader 1 vs ours 24/24, reader 2 vs ours 24/24, reader 1 vs reader 2 24/24."
 }

@@ -1,4 +1,4 @@
-# Search map: everything tried so far (maintained; last update 2026-10-16)
+# Search map: everything tried so far (maintained; last update 2026-12-10)
 
 Purpose: the standing order requires that a final verdict, whichever way, come with a complete map of what was searched. This file is that map. Details and numbers live in STATE.md (findings F1-F35, M1-M5, U1) and the reports in research/.
 
@@ -13,7 +13,7 @@ Purpose: the standing order requires that a final verdict, whichever way, come w
 | Physical correlates | F12 (M343 on smaller seals; the 1930s 're-analysis' uses the same measurements, F36; no support on the small independent metric subset, F37), F13, F14 (no sign x animal), F17 (no drift), F18, F19 (round-seal lexicon), F24 (no site dialect), F27 | shape and size correlate; emblem, site, date do not |
 | What the texts are | F22, F25, F26 (96% unique), F28/F29 (title blocks, opener formulae), title_blocks_v1 (replicated) | personal identifiers: opener formula + individual + title block + closer |
 | Tamil Nadu graffiti continuity | F31 (look-alikes do not behave alike, p = 0.51) | closed (side test) |
-| Third side of incised tablets (circle-dots, untranscribed) | F40: 17 plate readings; 5/7 match the stroke count; values only 2-3 | open: transcribe all C sides (CISI vol. 1 pp. 223-233), then test |
+| Third side of incised tablets (circle-dots, untranscribed) | F40 + 2026-12-10 sweep of all 187 tablet/misc pages of CISI vols 1-2 (new: vol. 2 p. 343, H-974-984); analysis/circles_pairs.py | open, NOT established: 10/13 tablets match but 7 are one issue; per distinct issue 4/7, p = 0.12 (Oct '8/9, p 0.02' withdrawn); circles only 2-3; vols 1-2 exhausted for tablets; needs CISI vol. 3.1 |
 | Hold-out / registry | 30% sealed (SHA-256 public), P1-P16 frozen, score_registry.py | ready; waiting for new inscriptions |
 
 ## B. Anchor routes (one object joining Indus signs to a readable script or a quantity)
@@ -25,7 +25,7 @@ Purpose: the standing order requires that a final verdict, whichever way, come w
 | Bahrain, Oman (Salut ST1 stamped jar, Ras al-Jinz), Iran (Susa text O, Konar Sandal, Tepe Yahya), Central Asia | agent sweeps (research/hybrid_seals_new_finds.md) | no object with Indus signs + readable script; Susa text O = aberrant Linear Elamite; both photos viewed 2026-10-16: no Indus-specific forms, closed |
 | Museum collections abroad, finds 2018-2026 | agent sweep | zero new Indus-inscribed objects abroad since 2018 |
 | India: Dholavira (Bisht 2015), Rakhigarhi 2011-26, Karanpura, Lothal L-56, Kanmer, Bhirrana, Farmana | reports/news sweeps (research/india_finds_2010-2026.md); L-56 checked on the CISI plate | Dholavira already in ICIT; Rakhigarhi seals unpublished; Karanpura's 4 objects already in corpus; L-56 Indus-only |
-| Weights as a numeric anchor (PNAS 2021 dataset) | download blocked (publisher/PMC interstitial); literature note research/numerals_weights_lit.md | open: needs the xlsx via browser |
+| Weights as a numeric anchor (PNAS 2021 dataset) | 408 Indus weights via Europe PMC API, F41 (analysis/weights1.py) | closed: no inscribed weight; system uses 1/2/4u, stroke value 3 is ~50% of {2,3} on texts vs 1.4% of weights; no counted sign takes weight-only values |
 | Two-sided tablets (tall-N + cup formula) as quantities | F15, F33, F38, F39, P6/P16/P17; Wells's three Purana Qila pots (H-370-372) located in the corpus | formula with values {2,3,4}, never 5, rarely 1; value varies per issue within {2,3,4}; not shown to be counts |
 
 ## C. People and data access
